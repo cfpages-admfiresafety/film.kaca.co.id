@@ -4,4003 +4,4203 @@
   "urls": [
     {
       "url": "/about/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/apartemen/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/contact/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/gedung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/hotel/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/jenis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/kantor/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/masjid/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/one-way/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/pabrik/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/pasang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/restoran/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/riben-rayben/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/ruangan/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/ruko/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/rumah-sakit/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/rumah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/safety/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/sandblast/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/sekolah/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/sparta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-bogor/kaca-film-riben-rayben-babakan-madang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-depok/kaca-film-riben-rayben-tapos/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-barat/kaca-film-riben-rayben-cengkareng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-barat/kaca-film-riben-rayben-kalideres/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-barat/kaca-film-riben-rayben-kebon-jeruk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-barat/kaca-film-riben-rayben-kembangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-barat/kaca-film-riben-rayben-palmerah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-barat/kaca-film-riben-rayben-taman-sari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-barat/kaca-film-riben-rayben-tambora/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-pusat/kaca-film-riben-rayben-cempaka-putih/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-pusat/kaca-film-riben-rayben-gambir/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-pusat/kaca-film-riben-rayben-johar-baru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-pusat/kaca-film-riben-rayben-kemayoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-pusat/kaca-film-riben-rayben-sawah-besar/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-pusat/kaca-film-riben-rayben-senen/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-pusat/kaca-film-riben-rayben-tanah-abang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-jagakarsa/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-kebayoran-baru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-kebayoran-lama/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-mampang-prapatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-pancoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-pasar-minggu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-pesanggrahan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-setia-budi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-selatan/kaca-film-riben-rayben-tebet/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-cakung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-ciracas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-duren-sawit/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-jatinegara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-kramat-jati/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-makasar/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-matraman/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-jakarta-timur/kaca-film-riben-rayben-pulo-gadung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-tangerang-selatan/kaca-film-riben-rayben-ciputat-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-tangerang-selatan/kaca-film-riben-rayben-ciputat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-tangerang-selatan/kaca-film-riben-rayben-pamulang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-tangerang-selatan/kaca-film-riben-rayben-pondok-aren/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-tangerang-selatan/kaca-film-riben-rayben-serpong-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-tangerang-selatan/kaca-film-riben-rayben-serpong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/kaca-film-riben-rayben-tangerang-selatan/kaca-film-riben-rayben-setu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-babakan-madang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-babelan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-balaraja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-batuceper/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-beji/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-bekasi-barat/",
-      "score": 82
+      "score": 90
+    },
+    {
+      "url": "/wilayah/one-way-bekasi-selatan/",
+      "score": 83
+    },
+    {
+      "url": "/wilayah/one-way-bekasi-timur/",
+      "score": 83
     },
     {
       "url": "/wilayah/one-way-bekasi-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bekasi/",
-      "score": 82
+      "score": 90
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-babelan/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-bekasi-barat/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-bekasi-selatan/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-bekasi-timur/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-bekasi-utara/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-bojongmangu/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cabangbungin/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cibarusah/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cibitung/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cikarang-barat/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cikarang-kabupaten/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cikarang-pusat/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cikarang-selatan/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cikarang-timur/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cikarang-utara/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-cikupa/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-citereup/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-gunung-putri/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-jatiasih/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-jatisampurna/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-jayakerta/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-karangbahagia/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-kedungwaringin/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-medan-satria/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-muara-gembong/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-mustika-jaya/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-pabuaran/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-padalarang/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-pakisjaya/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-palaran/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-panongan/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-pebayuran/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-pedurenan/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-pondok-gede/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-pondok-melati/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-rawalumbu/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-sukakarya/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-sukakerta/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-sukatani/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-sukawangi/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-tambelang/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-tambun-selatan/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-tambun-utara/",
+      "score": 85
+    },
+    {
+      "url": "/wilayah/one-way-bekasi/one-way-tarumajaya/",
+      "score": 85
     },
     {
       "url": "/wilayah/one-way-benda/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-bogor-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bogor-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bogor-tengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bogor-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bogor-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bogor/",
-      "score": 86
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bojonggede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bojongmangu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-bojongsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-cabangbungin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cakung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-caringin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cariu/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cempaka-putih/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cengkareng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-ciampea/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-ciawi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cibarusah/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cibinong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cibitung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cibodas/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cibungbulang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cigombong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cigudeg/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cijeruk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cikarang-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-cikarang-kabupaten/",
-      "score": 82
+      "score": 90
+    },
+    {
+      "url": "/wilayah/one-way-cikarang-pusat/",
+      "score": 83
+    },
+    {
+      "url": "/wilayah/one-way-cikarang-selatan/",
+      "score": 83
     },
     {
       "url": "/wilayah/one-way-cikarang-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-cikarang-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-cikupa/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cilandak/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-ciledug/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cileungsi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cilincing/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cilodong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cimanggis/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cinere/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-ciomas/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cipayung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cipondoh/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-ciputat-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-ciputat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-ciracas/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cisarua/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cisauk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-ciseeng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-cisoka/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-citereup/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-citeureup/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-curug/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-depok/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-dramaga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-duren-sawit/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-gambir/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-grogol-petamburan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-gunung-kaler/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-gunung-putri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-gunung-sindur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-jagakarsa/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jakarta-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-jakarta-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-jakarta-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-jakarta-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-jakarta-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-jambe/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jasinga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jatiasih/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jatinegara/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jatisampurna/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jatiuwung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jayakerta/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jayanti/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-johar-baru/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-jonggol/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kalideres/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-karangbahagia/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-karangtengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-karawaci/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kebayoran-baru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-kebayoran-lama/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-kebon-jeruk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kedungwaringin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kelapa-dua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-kelapa-gading/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-kemang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kemayoran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kembangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kemiri/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kepulauan-seribu-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-kepulauan-seribu-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-kepulauan-seribu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-klapanunggal/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-koja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kosambi/",
-      "score": 82
+      "score": 94
+    },
+    {
+      "url": "/wilayah/one-way-kramat-jati/",
+      "score": 87
     },
     {
       "url": "/wilayah/one-way-kresek/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-kronjo/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-larangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-legok/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-leuwiliang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-leuwisadeng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-limo/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-makasar/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-mampang-prapatan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-matraman/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-mauk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-medan-satria/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-megamendung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-mekarbaru/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-menteng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-muara-gembong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-mustika-jaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-nanggung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-neglasari/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pabuaran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-padalarang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pademangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pakisjaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pakuhaji/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-palaran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-palmerah/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pamijahan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pamulang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pancoran-mas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-pancoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-panongan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-parung-panjang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-parung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-pasar-kemis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-pasar-minggu/",
-      "score": 82
+      "score": 90
+    },
+    {
+      "url": "/wilayah/one-way-pebayuran/",
+      "score": 87
     },
     {
       "url": "/wilayah/one-way-pedurenan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pegedengan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-penjaringan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-periuk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pesanggrahan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pinang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-pondok-aren/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-pondok-gede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-pondok-melati/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-pulo-gadung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-rajeg/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-rawalumbu/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-rumpin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sawah-besar/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sawangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-senen/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sepatan-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-sepatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-serpong-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-serpong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-setia-budi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-setu/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sindang-jaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-solear/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sukadiri/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sukajaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sukakarya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-sukakerta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-sukamakmur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-sukamulya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-sukaraja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sukatani/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sukawangi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-sukmajaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-tajurhalang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-taman-sari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tamansari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tambelang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-tambora/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-tambun-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tambun-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tanah-abang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-tangerang-2/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tangerang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tangerang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tanjung-priok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tanjungsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tapos/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-tarumajaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-tebet/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-teluknaga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/one-way-tenjo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tenjolaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/one-way-tigaraksa/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/riben-rayben-babelan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-balaraja/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-batuceper/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-beji/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bekasi-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bekasi-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bekasi-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bekasi-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bekasi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-benda/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bogor-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bogor-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bogor-tengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bogor-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bogor-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bogor/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bojonggede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bojongmangu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-bojongsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cabangbungin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-caringin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cariu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-ciampea/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-ciawi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cibarusah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cibinong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cibitung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cibodas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cibungbulang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cigombong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cigudeg/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cijeruk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cikarang-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cikarang-kabupaten/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cikarang-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cikarang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cikarang-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cikarang-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cikupa/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-ciledug/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cileungsi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cilincing/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cilodong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cimanggis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cinere/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-ciomas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cipayung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cipondoh/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cisarua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cisauk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-ciseeng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-cisoka/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-citereup/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-citeureup/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-curug/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-depok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-dramaga/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-gunung-kaler/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-gunung-putri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-gunung-sindur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jakarta-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jakarta-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jakarta-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jakarta-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jakarta-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jambe/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jasinga/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jatiasih/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jatisampurna/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jatiuwung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jayakerta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jayanti/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-jonggol/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-karangbahagia/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-karangtengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-karawaci/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kedungwaringin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kelapa-dua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kelapa-gading/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kemang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kemiri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kepulauan-seribu-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kepulauan-seribu-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kepulauan-seribu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-klapanunggal/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-koja/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kosambi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kresek/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-kronjo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-larangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-legok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-leuwiliang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-leuwisadeng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-limo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-mauk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-medan-satria/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-megamendung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-mekarbaru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-muara-gembong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-mustika-jaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-nanggung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-neglasari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pabuaran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-padalarang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pademangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pakisjaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pakuhaji/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-palaran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pamijahan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pancoran-mas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-panongan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-parung-panjang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-parung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pasar-kemis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pebayuran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pedurenan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pegedengan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-penjaringan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-periuk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pinang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pondok-gede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-pondok-melati/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-rajeg/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-rawalumbu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-rumpin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sawangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sepatan-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sepatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sindang-jaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-solear/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukadiri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukakarya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukakerta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukamakmur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukamulya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukaraja/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukatani/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukawangi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-sukmajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tajurhalang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tamansari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tambelang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tambun-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tambun-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tangerang-2/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tangerang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tangerang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tanjung-priok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tanjungsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tarumajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-teluknaga/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tenjo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tenjolaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/riben-rayben-tigaraksa/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-babakan-madang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-babelan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-balaraja/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-batuceper/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-beji/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bekasi-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bekasi-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bekasi-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bekasi-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bekasi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-benda/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bogor-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bogor-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bogor-tengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bogor-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bogor-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bogor/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bojonggede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bojongmangu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-bojongsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cabangbungin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cakung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-caringin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cariu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cempaka-putih/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cengkareng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciampea/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciawi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cibarusah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cibinong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cibitung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cibodas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cibungbulang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cigombong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cigudeg/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cijeruk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cikarang-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cikarang-kabupaten/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cikarang-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cikarang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cikarang-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cikarang-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cikupa/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cilandak/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciledug/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cileungsi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cilincing/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cilodong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cimanggis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cinere/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciomas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cipayung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cipondoh/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciputat-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciputat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciracas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cisarua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cisauk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-ciseeng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-cisoka/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-citereup/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-citeureup/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-curug/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-depok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-dramaga/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-duren-sawit/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-gambir/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-grogol-petamburan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-gunung-kaler/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-gunung-putri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-gunung-sindur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jagakarsa/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jakarta-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jakarta-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jakarta-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jakarta-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jakarta-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jambe/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jasinga/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jatiasih/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jatinegara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jatisampurna/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jatiuwung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jayakerta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jayanti/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-johar-baru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-jonggol/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kalideres/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-karangbahagia/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-karangtengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-karawaci/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kebayoran-baru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kebayoran-lama/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kebon-jeruk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kedungwaringin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kelapa-dua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kelapa-gading/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kemang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kemayoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kembangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kemiri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kepulauan-seribu-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kepulauan-seribu-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kepulauan-seribu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-klapanunggal/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-koja/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kosambi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kramat-jati/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kresek/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-kronjo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-larangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-legok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-leuwiliang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-leuwisadeng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-limo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-makasar/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-mampang-prapatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-matraman/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-mauk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-medan-satria/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-megamendung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-mekarbaru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-menteng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-muara-gembong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-mustika-jaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-nanggung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-neglasari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pabuaran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-padalarang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pademangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pakisjaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pakuhaji/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-palaran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-palmerah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pamijahan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pamulang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pancoran-mas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pancoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-panongan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-parung-panjang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-parung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pasar-kemis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pasar-minggu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pebayuran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pedurenan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pegedengan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-penjaringan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-periuk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pesanggrahan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pinang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pondok-aren/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pondok-gede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pondok-melati/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-pulo-gadung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-rajeg/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-rawalumbu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-rumpin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sawah-besar/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sawangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-senen/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sepatan-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sepatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-serpong-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-serpong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-setia-budi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-setu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sindang-jaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-solear/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukadiri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukakarya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukakerta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukamakmur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukamulya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukaraja/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukatani/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukawangi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-sukmajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tajurhalang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-taman-sari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tamansari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tambelang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tambora/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tambun-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tambun-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tanah-abang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tangerang-2/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tangerang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tangerang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tanjung-priok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tanjungsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tapos/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tarumajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tebet/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-teluknaga/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tenjo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tenjolaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/safety-security-tigaraksa/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-babakan-madang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-babelan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-balaraja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-batuceper/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-beji/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-bekasi-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bekasi-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bekasi-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bekasi-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bekasi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-benda/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-bogor-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bogor-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bogor-tengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bogor-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bogor-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bogor/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bojonggede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bojongmangu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-bojongsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cabangbungin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-cakung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-caringin/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cariu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cempaka-putih/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-cengkareng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-ciampea/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-ciawi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cibarusah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cibinong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cibitung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cibodas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cibungbulang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cigombong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cigudeg/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cijeruk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-cikarang-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cikarang-kabupaten/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cikarang-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cikarang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cikarang-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cikarang-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cikupa/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cilandak/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-ciledug/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cileungsi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cilincing/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cilodong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cimanggis/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-cinere/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-ciomas/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-cipayung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cipondoh/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-ciputat-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-ciputat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-ciracas/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-cisarua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cisauk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-ciseeng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-cisoka/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-citereup/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-citeureup/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-curug/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-depok/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-dramaga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-duren-sawit/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-gambir/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-grogol-petamburan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-gunung-kaler/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-gunung-putri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-gunung-sindur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jagakarsa/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-jakarta-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jakarta-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jakarta-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jakarta-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jakarta-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jambe/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-jasinga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-jatiasih/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jatinegara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jatisampurna/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jatiuwung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jayakerta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-jayanti/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-johar-baru/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-jonggol/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-kalideres/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-karangbahagia/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-karangtengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-karawaci/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kebayoran-baru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kebayoran-lama/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kebon-jeruk/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kedungwaringin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-kelapa-dua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kelapa-gading/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kemang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kemayoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kembangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kemiri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kepulauan-seribu-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kepulauan-seribu-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-kepulauan-seribu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-klapanunggal/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-koja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-kosambi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-kramat-jati/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-kresek/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-kronjo/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-larangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-legok/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-leuwiliang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-leuwisadeng/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-limo/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-makasar/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-mampang-prapatan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-matraman/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-mauk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-medan-satria/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-megamendung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-mekarbaru/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-menteng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-muara-gembong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-mustika-jaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-nanggung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-neglasari/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-pabuaran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-padalarang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pademangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pakisjaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pakuhaji/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-palaran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-palmerah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pamijahan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pamulang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pancoran-mas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pancoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-panongan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-parung-panjang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-parung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pasar-kemis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pasar-minggu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pebayuran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-pedurenan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-pegedengan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-penjaringan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-periuk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-pesanggrahan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-pinang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-pondok-aren/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pondok-gede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pondok-melati/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-pulo-gadung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-rajeg/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-rawalumbu/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-rumpin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-sawah-besar/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sawangan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-senen/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-sepatan-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sepatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-serpong-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-serpong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-setia-budi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-setu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sindang-jaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-solear/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-sukadiri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukakarya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukakerta/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukamakmur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukamulya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukaraja/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukatani/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukawangi/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-sukmajaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tajurhalang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-taman-sari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tamansari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tambelang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tambora/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tambun-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tambun-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tanah-abang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tangerang-2/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tangerang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tangerang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tanjung-priok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tanjungsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tapos/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-tarumajaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-tebet/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-teluknaga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sandblast-tenjo/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tenjolaya/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sandblast-tigaraksa/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-babakan-madang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-babelan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-balaraja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-batuceper/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-beji/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-bekasi-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bekasi-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bekasi-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bekasi-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bekasi/",
-      "score": 86
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-benda/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-bogor-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bogor-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bogor-tengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bogor-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bogor-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bogor/",
-      "score": 86
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bojonggede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bojongmangu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-bojongsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cabangbungin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-caringin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cariu/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cempaka-putih/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cengkareng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-ciampea/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-ciawi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cibarusah/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cibinong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cibitung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cibodas/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cibungbulang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cigombong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cigudeg/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cijeruk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cikarang-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cikarang-kabupaten/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cikarang-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cikarang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cikarang-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cikarang-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cikupa/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cilandak/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-ciledug/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cileungsi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cilincing/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cilodong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cimanggis/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cinere/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-ciomas/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cipayung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cipondoh/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-ciputat-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-ciputat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-cisarua/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cisauk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-ciseeng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-cisoka/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-citereup/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-citeureup/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-curug/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-depok/",
-      "score": 86
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-dramaga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-duren-sawit/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-gambir/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-grogol-petamburan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-gunung-kaler/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-gunung-putri/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-gunung-sindur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-jagakarsa/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jakarta-barat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-jakarta-pusat/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-jakarta-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-jakarta-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-jakarta-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-jambe/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jasinga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jatiasih/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jatinegara/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jatisampurna/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jatiuwung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jayakerta/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jayanti/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-johar-baru/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-jonggol/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kalideres/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-karangbahagia/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-karangtengah/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-karawaci/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kebayoran-baru/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-kebayoran-lama/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-kebon-jeruk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kedungwaringin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kelapa-dua/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-kelapa-gading/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-kemang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kemayoran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kembangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kemiri/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kepulauan-seribu-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-kepulauan-seribu-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-kepulauan-seribu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-klapanunggal/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-koja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kosambi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kramat-jati/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kresek/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-kronjo/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-larangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-legok/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-leuwiliang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-leuwisadeng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-limo/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-makasar/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-mampang-prapatan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-matraman/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-mauk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-medan-satria/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-megamendung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-mekarbaru/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-menteng/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-muara-gembong/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-mustika-jaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-nanggung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-neglasari/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pabuaran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-padalarang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pademangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pakisjaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pakuhaji/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-palaran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-palmerah/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pamijahan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pamulang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pancoran-mas/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-pancoran/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-panongan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-parung-panjang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-parung/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-pasar-kemis/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-pasar-minggu/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-pebayuran/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pedurenan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pegedengan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-penjaringan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-periuk/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pesanggrahan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pinang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-pondok-aren/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-pondok-gede/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-pondok-melati/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-pulo-gadung/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-rajeg/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-rawalumbu/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-rumpin/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sawah-besar/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sawangan/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-senen/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sepatan-timur/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-sepatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-serpong-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-serpong/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-setia-budi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-setu/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sindang-jaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-solear/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukadiri/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukajaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukakarya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukakerta/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukamakmur/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukamulya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukaraja/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukatani/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukawangi/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-sukmajaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tajurhalang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-taman-sari/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tamansari/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tambelang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tambora/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tambun-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-tambun-utara/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-tanah-abang/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tangerang-2/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-tangerang-selatan/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-tangerang/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-tanjung-priok/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-tanjungsari/",
-      "score": 82
+      "score": 90
     },
     {
       "url": "/wilayah/sparta-tapos/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tarumajaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tebet/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-teluknaga/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tenjo/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tenjolaya/",
-      "score": 82
+      "score": 94
     },
     {
       "url": "/wilayah/sparta-tigaraksa/",
-      "score": 82
+      "score": 94
     }
   ]
 }
